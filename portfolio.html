@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 
 <html>
+        <head>
          <title> SHADOW | Portfolio\</title>     
          <link rel="stylesheet" href="style.css"> 
          <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -9,17 +10,19 @@
 <body>
 
 <!-- Navigation Bar -->
-<header class="header1">
-    <h2 class="name">&lt;/&gt;SHADOW</h2>
+<header class="header">
+   <div class="header1" >
+     <h2 class="name">&lt;/&gt;SHADOW</h2>
+   </div>
 
-    <nav>
+    <div class="header2">
         <a href="#home">Home</a>
         <a href="#about">About</a>
         <a href="#skills">Skills</a>
         <a href="#projects">Projects</a>
         <a href="#education">Education</a>
         <a href="#contact">Contact</a>
-    </nav>
+    </div>
 </header>
 
 <hr>
@@ -36,7 +39,10 @@
             <p>Welcome to my portfolio! <br>Explore my skills, projects and journey.</p>
         </div>
 
-        <img class="img" src="https://imgs.search.brave.com/fOdVDuPYe_jnHcfN4qAl9JzUjLIUJSUULH5WIFZ26zA/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMuc3RvY2tjYWtl/LmNvbS9wdWJsaWMv/OC85LzYvODk2ZDk0/ZDAtMTgxYy00NjUz/LWIxNzUtNTQ2ZWJi/YzU2ZWYyX2xhcmdl/L2NvZGluZy1pbi1w/dXJwbGUtc3RvY2tj/YWtlLmpwZw" alt="guy_coding">
+
+        <div class="img">
+            <img src="https://imgs.search.brave.com/fOdVDuPYe_jnHcfN4qAl9JzUjLIUJSUULH5WIFZ26zA/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMuc3RvY2tjYWtl/LmNvbS9wdWJsaWMv/OC85LzYvODk2ZDk0/ZDAtMTgxYy00NjUz/LWIxNzUtNTQ2ZWJi/YzU2ZWYyX2xhcmdl/L2NvZGluZy1pbi1w/dXJwbGUtc3RvY2tj/YWtlLmpwZw" alt="guy_coding">
+        </div>
 
     </div>
 
@@ -58,8 +64,13 @@
 <!-- About Section -->
 <section id="about">
     <div class="about">
-        <h2> &#9632; About Me</h2>
-        <hr>
+        <div>
+            <h2> <span>&#9632;</span> About Me</h2>
+        </div>
+        <div>
+            <hr>
+        </div>
+        
     </div>
 
     <p>
@@ -74,14 +85,16 @@
 
 <!-- Skills Section -->
 <section id="skills">
+        <div>
+            <h2> <span>&#9733;</span> My Skills</h2>
+        </div>
 
-    <div class="skills">
-        <h2>&#9733; My Skills</h2>
+        <div>
+            <hr>
+        </div>
+        
 
-        <hr>
-    </div>
-
-    <ul>
+    <ul class="list">
         <li>C</li>
         <li>C++</li>
         <li>Java</li>
@@ -98,8 +111,12 @@
 <section id="projects">
 
     <div class="projects">
-        <h2>&#9632; My Projects</h2>
+    <div>
+        <h2> <span>&#9632;</span> My Projects</h2>
+    </div>
+    <div>
         <hr>
+    </div>
     </div>
 
     <p>Projects will be added soon!</p>
@@ -111,8 +128,12 @@
 <section id="education">
 
     <div class="education">
-        <h2> &#9632 Education</h2>
-        <hr>
+        <div>
+            <h2> <span>&#9632</span> Education</h2>
+        </div>
+        <div>
+            <hr>
+        </div>
     </div>
     <h3>B.Tech - Computer Science and Engineering (CSM)</h3>
 
@@ -127,8 +148,12 @@
 <section id="contact">
 
     <div class="contact">
-        <h2>	&#9743; Contact Me</h2>
-        <hr>
+        <div>
+            <h2> <span>&#9743;</span> Contact Me</h2>
+        </div>
+        <div>
+            <hr>
+        </div>
     </div>
 
     <p>Feel free to connect with me!</p>
@@ -145,7 +170,7 @@
 <!-- Footer -->
 <footer>
 
-    <p style="text-align: center; ">&copy; 2026 SHADOW. All Rights Reserved.</p>
+    <p>&copy; 2026 SHADOW. All Rights Reserved.</p>
 
 </footer>
 
