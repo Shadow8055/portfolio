@@ -122,9 +122,9 @@ span{
     word-spacing: 5px;
 }
 
-#skills{
+.skills{
     display: grid;
-    grid-template-columns: 320px 1fr;
+    grid-template-columns: 330px 1fr;
     align-items: center;
     margin-top: 30px;
 }
