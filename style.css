@@ -1,11 +1,27 @@
 
 .header{
-    background-color: #140E37;
+    background-color: #20174f;
     align-items: center;
     gap: 15px;  
     display: grid;
     grid-template-columns: 1fr 2fr;
     margin-top: 20px;
+    position: sticky;
+    min-height: 50px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    padding-left: 30px;
+    padding-right: 20px;
+    border-radius: 100px;
+}
+
+#body{
+    padding-top: 10px;
+}
+
+#home{
+    padding-top: 30px;
+    padding-bottom: 20px;
 }
 
 .header2{
@@ -32,7 +48,7 @@
 }
 
 body{
-    background-color: #1A133D;
+    background-color: #2b1e6a;
     font-family: 'Poppins', sans-serif;
     margin-left: 50px;
     margin-right: 50px;
@@ -87,7 +103,7 @@ hr{
 a{
     display: inline-block;
     color: white;
-    padding: 10px 20px 15px 20px;
+    padding: 10px 20px 25px 20px;
     height: 16px;
     text-align: center;
     font-weight: bold;
