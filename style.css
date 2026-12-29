@@ -16,7 +16,8 @@
 }
 
 #body{
-    padding-top: 10px;
+    padding-top: 30px;
+    position: sticky;
 }
 
 #home{
@@ -26,6 +27,7 @@
 
 .header2{
     text-align: right;
+    margin-right: 50px;
 }
 
 .header2 a{
@@ -112,11 +114,18 @@ a{
 }
 
 a:hover{
-    background-color: #985DE1;
+    background-color: #3c2998;
+    height: 25px;
+    width: 150px;
+    box-shadow: 10px 10px 10px #8269ff;
+
 }
+
+
 
 .link a{
     border: #985DE1 solid;
+    margin-right: 20px;
 }
 
 span{
